@@ -8,7 +8,7 @@
 
   upstream: {
     url: "https://github.com/x-heep/x-heep.git"
-    rev: "c3a91b3cd3f4327d9953eb22099de978c294cbec"
+    rev: "ba927f130f7a43f401141974a4b21bba51cf11cb"
   }
 
   patch_dir: "patches/x-heep"
